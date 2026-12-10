@@ -38,9 +38,9 @@ lorenzo:
 ## ☁️ Cloud & infrastructure
 
 <p align="center">
-  <a href="https://www.credly.com/badges/17f581f9-cb8d-411f-8e38-a8eeb997ba8a"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" height="96" alt="Official AWS Certified Solutions Architect – Associate badge" /><img src="./assets/cert-saa.svg" height="96" alt="AWS Certified Solutions Architect – Associate. April 2025, valid until April 2028. Verify on Credly." /></a>
-  <br>
-  <a href="https://www.credly.com/badges/1de36c43-77f6-46e9-921d-4a82441d3fee"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" height="96" alt="Official AWS Certified Cloud Practitioner badge" /><img src="./assets/cert-ccp.svg" height="96" alt="AWS Certified Cloud Practitioner. March 2025, valid until March 2028. Verify on Credly." /></a>
+  <a href="https://www.credly.com/badges/17f581f9-cb8d-411f-8e38-a8eeb997ba8a"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="16%" alt="Official AWS Certified Solutions Architect – Associate badge" /><img src="./assets/cert-saa.svg" width="31%" alt="AWS Certified Solutions Architect – Associate. April 2025, valid until April 2028. Verify on Credly." /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/1de36c43-77f6-46e9-921d-4a82441d3fee"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="16%" alt="Official AWS Certified Cloud Practitioner badge" /><img src="./assets/cert-ccp.svg" width="31%" alt="AWS Certified Cloud Practitioner. March 2025, valid until March 2028. Verify on Credly." /></a>
 </p>
 
 <img src="./assets/cloud.svg" width="100%" alt="How the Nextt fleet runs: one codebase, one stack per customer. Cloudflare in front, an nginx origin on Hetzner, one isolated Docker stack per customer, shared WhatsApp, SMS, AI and payment services, releases via ghcr.io and backups over Tailscale to Proxmox and RustFS." />
